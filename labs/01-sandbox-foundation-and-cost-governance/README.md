@@ -2,7 +2,7 @@
 
 **Change ticket:** `CHG-2026-1222A`  
 **Organization:** Iron Blue Defender (`ironbluedefender.com`)  
-**Author:** Jermaine Faltine, Systems Engineer III  
+**Author:** Jermaine Faltine  
 **Status:** Implemented & Validated
 
 This change establishes the governed Azure sandbox foundation used by Iron Blue Defender platform engineering. The work creates a CAF-aligned resource group with mandatory cost-allocation tags and a subscription-scoped monthly budget with actual-cost email alerts. Compute, networking, and identity workloads land on this foundation in later changes.
