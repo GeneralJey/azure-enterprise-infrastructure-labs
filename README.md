@@ -2,7 +2,7 @@
 
 Production-style Azure infrastructure, governance, identity, networking, and operations work for **Iron Blue Defender** (`ironbluedefender.com`).
 
-This repository documents real enterprise cloud engineering implementations executed through change-management workflows. Each change includes a ticket, architecture context, Portal plus Azure CLI plus PowerShell execution, validation evidence, and a teardown runbook. The work is authored by **Jermaine Faltine**, Systems Engineer III.
+This repository documents real enterprise cloud engineering implementations executed through change-management workflows. Each change includes a ticket, architecture context, Portal, Azure CLI, and PowerShell execution, validation evidence, and a teardown runbook. Authored by **Jermaine Faltine**.
 
 ## Enterprise Standards
 
