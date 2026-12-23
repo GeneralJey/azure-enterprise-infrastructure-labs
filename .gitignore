@@ -1,0 +1,37 @@
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor folders and swap files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.publishsettings
+secrets.json
+credentials.json
+azureauth.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.cache
+.cache/
+tmp/
+temp/
