@@ -35,3 +35,4 @@ All Subscription IDs, Tenant IDs, emails, keys, tokens, and public IP addresses 
 | Lab | Ticket | Implementation | Focus | Date |
 | --- | --- | --- | --- | --- |
 | `#01` | `CHG-2026-1222A` | [Sandbox Foundation & Cost Governance](labs/01-sandbox-foundation-and-cost-governance/README.md) | Governance, Cost Management, Azure CLI, PowerShell | `2026-12-22` |
+| `#02` | `CHG-2026-1226A` | [Microsoft Entra ID Users, B2B Guests & Groups](labs/02-entra-id-users-and-groups/README.md) | Entra ID, Identity Governance, B2B, Dynamic Groups, Azure CLI, Microsoft Graph PowerShell | `2026-12-26` |
